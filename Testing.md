@@ -1,1 +1,3 @@
-![](![test](https://user-images.githubusercontent.com/26574827/55023973-94eb8680-5006-11e9-8132-6336756ab349.jpg))
+[[images/test.jpg]]
+
+Testing
