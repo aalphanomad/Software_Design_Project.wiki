@@ -1,3 +1,0 @@
-[[images/test.jpg]]
-
-Testing
