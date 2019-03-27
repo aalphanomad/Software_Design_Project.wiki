@@ -1,3 +1,3 @@
 The diagrams:
 
-[[<images>/<ComponentDiagram>]]
+[[<images>/ComponentDiagram.png]]
