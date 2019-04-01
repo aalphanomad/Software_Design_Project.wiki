@@ -4,6 +4,8 @@ The diagrams:
 
 [[images/ComponentDiagram1.png]]
 
+
+
 **Deployment Diagram:**
 
 [[pictures/DeploymentDiagram.png]]
