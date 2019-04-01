@@ -2,7 +2,7 @@ The diagrams:
 
 **Component Diagram:**
 
-[[images/ComponentDiagram.png]]
+[[images/ComponentDiagram1.png]]
 
 **Deployment Diagram:**
 
