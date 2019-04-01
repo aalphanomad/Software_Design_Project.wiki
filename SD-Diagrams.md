@@ -1,9 +1,9 @@
 The diagrams:
 
-**Component Diagram**
+**Component Diagram:**
 
 [[images/ComponentDiagram.png]]
 
-**Deployment Diagram**
+**Deployment Diagram:**
 
 [[pictures/DeploymentDiagram.png]]
