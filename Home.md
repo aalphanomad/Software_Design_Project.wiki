@@ -17,6 +17,7 @@ Copy and paster the following link into your browser to view the minutes of our 
 https://tree.taiga.io/project/abdullahnana-alphanomad/wiki/home
 
 **Application functionality**
+
 Upon opening the application, a login screen will appear. New tutors may click on the "New User?" button to fill in their personal details, select preferred tutoring courses and create an account. Tutors will then be able to log into the app using their student number and password.
 
 After logging in, users will be directed to the Home Screen. The menu nuttom will appear at the top left corner of the Home Screen which will allow users to view their courses, schedule, claims forms and change their settings. Users may also use the menu to logout of the app. 
