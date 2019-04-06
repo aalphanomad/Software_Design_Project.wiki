@@ -25,4 +25,4 @@ If a tutor wishes to record a new tutoring session, they may click on the "Gener
 
 Looking towards the future
 
-A list of our exciting potential additional functionality can be found on our Taiga site [here](https://tree.taiga.io/project/abdullahnana-alphanomad/backlog)
+A list of our exciting potential functionality can be found on our Taiga site [here](https://tree.taiga.io/project/abdullahnana-alphanomad/backlog).
