@@ -23,6 +23,6 @@ After logging in, users will be directed to the Home Screen. The quick navigatio
 
 If a tutor wishes to record a new tutoring session, they may click on the "Generate Claims Form" button on the Home SCreen where they will be able to enter the details of the session including the course, venue and time to confirm their session. Once the tutor clicks on the "Confirm" button, they will be able to click on the "Done" button to record their claim or click on the "Generate" button to create a QR code which can be scanned by the lecturer to verify the claims.
 
-Looking towards the future
+**Looking towards the future**
 
 A list of our exciting potential functionality can be found on our Taiga site [here](https://tree.taiga.io/project/abdullahnana-alphanomad/backlog).
