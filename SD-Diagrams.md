@@ -20,3 +20,9 @@ The current version of the AlphaNomad application only requires two physical dev
 [[images/ActivityDiagram.png]]
 
 The activity diagram illustrates the sequence in which users may navigate the functionality of the application. Users will be directed to the Homescreen after they have logged in. They will then be able to generate a claims form by entering the details of the session or they will be able to view their claims history for the month where they can also download a PDF of their claims.
+
+**Sequence Diagram**
+
+[[images/SequenceDiagram.png]]
+
+The sequence diagram shows the processes that are carried out for for each service that the application offers. It shows how the user, the device with the application and the database interact with each other for each service.
