@@ -26,3 +26,9 @@ The activity diagram illustrates the sequence in which users may navigate the fu
 [[images/SequenceDiagram.png]]
 
 The sequence diagram shows the processes that are carried out for for each service that the application offers. It shows how the user, the device with the application and the database interact with each other for each service.
+
+**Use Case Diagram**
+
+[[images/UseCase.png]]
+
+The Use Case Diagram describes the interaction between each user with the application. It shows which type of user can access a specific piece of information. 
