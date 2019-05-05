@@ -1,0 +1,3 @@
+The application also allows tutors to upload their transcripts using the Upload_Transcript class in the following way:
+
+The purpose of this class is to allow a user to upload their transcript. This class can be accessed via the RegisterActivity class or the HomeActivity class. This class also communicates with the backgroundworker class to establish a connection with the database to upload the transcript to the database. This class makes use of the upload_transcript.xml file.
