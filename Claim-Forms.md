@@ -1,4 +1,4 @@
-Generating claim forms is one of the functionalities offered by the AlphaNomad application. Tutors are be able to download their tutoring history as a PDF. 
+Generating claim forms is one of the functionalities offered by the AlphaNomad application. Tutors are able to download their tutoring history as a PDF. 
 
 Here's how it works:
 
