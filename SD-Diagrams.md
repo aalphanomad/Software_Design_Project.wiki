@@ -13,22 +13,22 @@ The above diagram illustrates the interaction between different components of th
 [[pictures/DeploymentDiagram.png]]
 
 
-The current version of the AlphaNomad application only requires two physical devices, the user's device and a server. The user's device may be a cellphone or a tablet that downloads the application and the server stores allows the application to communicate with the database which stores all the information and data of the user. The server and the user's device communicate through TCP/IP.
+The current version of the AlphaNomad application and website only requires two physical devices, the user's device and a server. The user's device may be a cellphone or a tablet that downloads the application or visits the website through a browser and the server stores allows the application and website to communicate with the database which stores all the information and data of the user. The server and the user's device communicate through TCP/IP.
 
 **Activity Diagram** 
 
 [[images/ActivityDiagram.png]]
 
-The activity diagram illustrates the sequence in which users may navigate the functionality of the application. Users will be directed to the Homescreen after they have logged in. They will then be able to generate a claims form by entering the details of the session or they will be able to view their claims history for the month where they can also download a PDF of their claims.
+The activity diagram illustrates the sequence in which users may navigate the functionality of the application and website. Users will be directed to the Homescreen after they have logged in. They will then be able to generate a claims form by entering the details of the session or they will be able to view their claims history for the month where they can also download a PDF of their claims.
 
 **Sequence Diagram**
 
 [[images/SequenceDiagram.png]]
 
-The sequence diagram shows the processes that are carried out for for each service that the application offers. It shows how the user, the device with the application and the database interact with each other for each service.
+The sequence diagram shows the processes that are carried out for for each service that the application and website offers. It shows how the user, the device with the application, the browser with the website and the database interact with each other for each service.
 
 **Use Case Diagram**
 
 [[images/UseCase.png]]
 
-The Use Case Diagram describes the interaction between each user with the application. It shows which type of user can access a specific piece of information. 
+The Use Case Diagram describes the interaction between each user with the application and the website. It shows which type of user can access a specific piece of information. 
