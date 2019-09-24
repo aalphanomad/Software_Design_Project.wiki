@@ -13,7 +13,7 @@ The above diagram illustrates the interaction between different components of th
 [[pictures/DeploymentDiagram.png]]
 
 
-The current version of the AlphaNomad application and website only requires two physical devices, the user's device and a server. The user's device may be a cellphone or a tablet that downloads the application or visits the website through a browser and the server stores allows the application and website to communicate with the database which stores all the information and data of the user. The server and the user's device communicate through TCP/IP.
+The current versions of the AlphaNomad application and website require three physical devices, the user's device, a lamp server for the database and a web server. The user's device may be a cellphone or a tablet that downloads the application or visits the website through a browser. The server allows the application or website to communicate with the database which stores all the information and data of all users. The server and the user's device communicate through TCP/IP.
 
 **Activity Diagram** 
 
