@@ -4,7 +4,7 @@ The diagrams:
 
 [[images/ComponentDiagram.png]]
 
-The above diagram illustrates the interaction between different components of the AlphaNomad application. The application has a variety of functions(as explained in the adjacent block) which require information to be stored in a database. The PHP API allows the application to access data from the database which is stored on the server. PHP will fetch data from the database and return results to the application. This data can then be utilized in the functionality of the application. The application then projects this data to the user. 
+The above diagram illustrates the interaction between different components of the AlphaNomad application and website. The application and the website have a variety of functions(as explained in the adjacent block) which require information to be stored in a database. The PHP API allows the application or the website to access data from the database which is stored on the server. PHP will fetch data from the database and return results to the application or the website. This data can then be utilized in the functionality of the application/website. The application and the website then project this data to the user. 
 
 
 
@@ -19,13 +19,13 @@ The current versions of the AlphaNomad application and website require three phy
 
 [[images/ActivityDiagram.png]]
 
-The activity diagram illustrates the sequence in which users may navigate the functionality of the application and website. Users will be directed to the Homescreen after they have logged in. They will then be able to generate a claims form by entering the details of the session or they will be able to view their claims history for the month where they can also download a PDF of their claims.
+The activity diagram illustrates the sequence in which users may navigate the functionality of the application and website. Users will be directed to the Homescreen after they have logged in. They will then be able to generate a claims form by entering the details of the session or they will be able to view their claims history for the month, where they can also download a PDF of their claims.
 
 **Sequence Diagram**
 
 [[images/SequenceDiagram.png]]
 
-The sequence diagram shows the processes that are carried out for for each service that the application and website offers. It shows how the user, the device with the application, the browser with the website and the database interact with each other for each service.
+The sequence diagram shows the processes that are carried out for for each service that the application and website offer. It shows how the user, the device with the application, the browser with the website and the database interact with each other for each service.
 
 **Use Case Diagram**
 
