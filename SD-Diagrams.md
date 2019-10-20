@@ -33,7 +33,7 @@ The sequence diagram shows the processes that are carried out for for each servi
 
 The Use Case Diagram above describes the interaction between each user with the application. It shows which type of user can access a specific piece of information on the mobile application. 
 
-**Use Case Diagram For The Mobile Application**
+**Use Case Diagram For The Website**
 
 [[images/UseCaseWebsite.png]]
 
