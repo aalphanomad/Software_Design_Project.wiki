@@ -1,6 +1,6 @@
-The RegisterActivity class allows new users to register and create a profile on the application. It works as follows:
+The RegisterActivity class allows new users to register and create a profile on the application. 
 
-The purpose of this class is to allow new users to register. In order to register, the user is required to provide the following details:
+The purpose of this class is to allow tutors and lecturers to register on the platform. In order to register, the user is required to provide the following details:
 
 •	Name
 •	Wits student number
