@@ -1,6 +1,6 @@
 **Description of Application and Website:**
 
-Are you a lecturer or tutor? AlphaNomad is a web and mobile-based application that will make your life much easier! AlphaNomad is designed to track the number of hours and the courses that a tutor has tutored which will assist administrators to determine how much is owed to a particular tutor. The website will allow administrators to assign tutors to courses according to the tutors' preferences. An additional function of the website will allow administrative responsibilities to be carried out, this includes receiving applications from tutors and assigning responsibilities to lecturers.  
+Are you a lecturer or tutor? AlphaNomad is a web and mobile-based application that will make your life much easier! AlphaNomad is designed to track the number of hours and the courses that a tutor has tutored which will assist administrators to determine the amount payable to a particular tutor. The website allows administrators to assign tutors to courses according to the tutors' preferences. An additional function of the website will allow administrative responsibilities to be carried out, this includes receiving applications from tutors and assigning responsibilities to lecturers.  
 
 **Why did we choose this project?**
 
