@@ -1,3 +1,1 @@
-The application also allows tutors to upload their transcripts using the Upload_Transcript class in the following way:
-
-The purpose of this class is to allow a user to upload their transcript. This class can be accessed via the RegisterActivity class or the HomeActivity class. This class also communicates with the Backgroundworker class to establish a connection with the database to upload the transcript to the database. This class makes use of the upload_transcript.xml file.
+In order for the admin to knowledgeably accept/decline applications and to allocate a tutor to a course, the AlphaNomad system allows the tutor to upload their transcript whilst registering. If the tutor wishes to upload their transcript at a later stage, they will be able to do so by viewing their profile and selecting the "Upload Transcript" button. This will also ensure that a tutor can always keep the uploaded transcript up to date.
