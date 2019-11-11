@@ -1,4 +1,4 @@
-When a tutor is done with his/her tutor session, he/she will be able to generate a QR code which will be scanned by the lecturer to confirm the session details.  
+Once a tutor has completed a claim form, they will then be able to generate a QR code which will be scanned by the lecturer to validate that claim. 
 
 The qrGenerator class does the following:
 
