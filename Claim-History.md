@@ -1,4 +1,4 @@
-Another type of functionality that is offered by the AlphaNomad application is the history of claims. Each tutor may view his/her claims for the current month and they also have the option of viewing their claim history from previous months. They will be shown all the jobs that they did during their tutoring career.
+Another type of functionality that is offered by the AlphaNomad application and website is the history of claims. Each tutor may view his/her claims for the current month and they also have the option of viewing their claim history from previous months. They will be shown all the jobs that they did during their tutoring career.
 
 The Claim_History class takes care of this.
 
