@@ -1,1 +1,3 @@
 In order for the admin to knowledgeably accept/decline applications and to allocate a tutor to a course, the AlphaNomad system allows the tutor to upload their transcript whilst registering. If the tutor wishes to upload their transcript at a later stage, they will be able to do so by viewing their profile and selecting the "Upload Transcript" button. This will also ensure that a tutor can always keep the uploaded transcript up to date.
+Once the tutor uploads their transcript,they will also be able to view their transcript.
+The way in which the transcript assists the admin is that the admin can make more informed decisions based on the tutor's results when assigning tutors to courses.
